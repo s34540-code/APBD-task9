@@ -1,0 +1,29 @@
+@model List<WebApplication1.Models.UserNote>
+
+<h2>Dashboard</h2>
+
+<p>
+    <a href="/Dashboard/CreateNote">Add Note</a>
+</p>
+
+<form method="post" action="/Account/Logout">
+    <button type="submit">Logout</button>
+</form>
+
+<hr />
+
+<h3>Your Notes</h3>
+
+@if (Model.Count == 0)
+{
+    <p>No notes yet.</p>
+}
+
+@foreach (var note in Model)
+{
+    <div style="border:1px solid black; margin:10px; padding:10px;">
+        <h4>@note.Title</h4>
+        <p>@note.Content</p>
+        <small>@note.CreatedAt</small>
+    </div>
+}

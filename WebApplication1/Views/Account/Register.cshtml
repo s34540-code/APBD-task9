@@ -1,0 +1,27 @@
+@model WebApplication1.ViewModels.RegisterViewModel
+
+<h2>Register</h2>
+
+<form asp-controller="Account" asp-action="Register" method="post">
+
+   
+    <div asp-validation-summary="All" style="color:red"></div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" style="color:red"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+        <span asp-validation-for="Password" style="color:red"></span>
+    </div>
+
+    <br />
+
+    <button type="submit">Register</button>
+</form>

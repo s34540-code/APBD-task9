@@ -1,0 +1,22 @@
+.env
+
+
+# Build results
+bin/
+obj/
+
+# User secrets
+.env
+.env.*
+
+
+.idea/
+*.sln.iml
+
+
+wwwroot/
+
+
+*.log
+
+.DS_Store
